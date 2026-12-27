@@ -1,0 +1,31 @@
+
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is pooja room interior design?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pooja room interior design focuses on creating a functional and aesthetically organised prayer space within a home."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can pooja room designs be customised?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, pooja room designs can be customised according to available space, preferences and design requirements."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are the different types of pooja room designs?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Common options include traditional, modern, wooden, corner and wall-mounted pooja room designs."
+      }
+    }
+  ]
+}
