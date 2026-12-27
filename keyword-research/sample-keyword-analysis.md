@@ -102,15 +102,17 @@ Note: Multiple intent classifications can apply to the same keyword.
 **Primary Keyword:**
 - Pooja Room Interior Design in Trichy
 
-**Secondary Keywords:**
-- Pooja room designs
-- Pooja room design for home
-- Pooja unit interior design
-- Modern pooja unit
-- Pooja room furniture
-- Modular pooja unit
-- Pooja space designs
-
+Secondary keyword	Volume	KD	SEMrush intent	Selection
+Pooja room furniture	320	17	C	Commercial
+Large pooja mandir for home	390	21	C	Commercial
+Pooja room wall decor	210	19	C	Commercial
+Pooja room designs	6,600	20	I, C	Commercial*
+Pooja mandir designs	6,600	35	I, T	Transactional*
+Pooja cupboard designs	1,900	27	I, T	Transactional*
+Pooja mandapam designs	590	20	I, T	Transactional*
+Corner pooja mandir designs	320	25	I, T	Transactional*
+Wooden pooja mandir designs for home	320	21	I, T	Transactional*
+Pooja mandir for home designs	1,600	39	I, T	Transactional*
 ## 8. Keyword Mapping
 
 | Keyword | Target Page |
