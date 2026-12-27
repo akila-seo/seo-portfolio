@@ -1,0 +1,16 @@
+
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Pooja Room Interior Design",
+  "serviceType": "Interior Design",
+  "description": "Custom pooja room interior design services for residential spaces.",
+  "areaServed": {
+    "@type": "City",
+    "name": "Trichy"
+  },
+  "provider": {
+    "@type": "LocalBusiness",
+    "name": "Example Interior Design Studio"
+  }
+}
